@@ -1,0 +1,13 @@
+{% extends "index.html" %}
+{% block title %}Random{% endblock %}
+{% block content %}
+    <div class="cards">
+        <div class="card" style="width: 18rem;">
+            <div class="card-body">
+                <h5 class="card-title">{{ movie['title'] }}</h5>
+                <h6 class="card-subtitle mb-2 text-body-secondary">id: {{ movie['id'] }}</h6>
+                <p class="card-text">{{ movie['description'] }}</p>
+            </div>
+        </div>
+    </div>
+{% endblock %}

@@ -1,0 +1,32 @@
+{% extends "event_register.html" %}
+
+{% block title %}Participants List{% endblock %}
+
+{% block content %}
+  <h1>Registered Participants</h1>
+
+  {% if participants %}
+    <table class="table table-bordered">
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Email</th>
+          <th>Preferred Time</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for p in participants %}
+          <tr>
+            <td>{{ p.name }}</td>
+            <td>{{ p.email }}</td>
+            <td>{{ p.date }}</td>
+          </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  {% else %}
+    <p>No participants registered yet.</p>
+  {% endif %}
+
+  <a href="{{ url_for('event_register') }}" class="btn btn-secondary">Back to Registration</a>
+{% endblock %}

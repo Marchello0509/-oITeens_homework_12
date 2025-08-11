@@ -1,0 +1,52 @@
+[
+    {
+        "id": 1,
+        "title": "The Shawshank Redemption",
+        "description": "Two imprisoned men bond over a number of years, finding solace and eventual redemption through acts of common decency."
+    },
+    {
+        "id": 2,
+        "title": "Inception",
+        "description": "A skilled thief who steals corporate secrets through dream-sharing technology is given a chance at redemption if he can implant another person's idea into a target's subconscious."
+    },
+    {
+        "id": 3,
+        "title": "Spirited Away",
+        "description": "A young girl stumbles into a mysterious, spirit-filled world and must find her courage to save her parents and return home."
+    },
+    {
+        "id": 4,
+        "title": "The Godfather",
+        "description": "The aging patriarch of an organized crime dynasty transfers control of his clandestine empire to his reluctant son, with power, family and morality at stake."
+    },
+    {
+        "id": 5,
+        "title": "Parasite",
+        "description": "A darkly comic thriller about class conflict, following a poor family that infiltrates a wealthy household with unexpected and tragic consequences."
+    },
+    {
+        "id": 6,
+        "title": "The Dark Knight",
+        "description": "Batman faces his greatest psychological and moral challenge when the Joker unleashes chaos across Gotham, forcing difficult choices about justice and sacrifice."
+    },
+    {
+        "id": 7,
+        "title": "Pulp Fiction",
+        "description": "Interwoven stories of crime, redemption and dark humor collide in this nonlinear tale of Los Angeles criminals and small-time players."
+    },
+    {
+        "id": 8,
+        "title": "Arrival",
+        "description": "When mysterious alien ships appear around the globe, a linguist is recruited to decode their language and discovers a nonlinear truth about time and connection."
+    },
+    {
+        "id": 9,
+        "title": "Amélie",
+        "description": "A whimsical Parisian tale about a shy waitress who decides to change the lives of those around her for the better, while grappling with her own loneliness."
+    },
+    {
+        "id": 10,
+        "title": "The Grand Budapest Hotel",
+        "description": "A colorful, fast-paced caper following the adventures of a legendary concierge and his lobby boy as they become embroiled in a theft, a murder, and the politics of a fictional Europe."
+    }
+]
